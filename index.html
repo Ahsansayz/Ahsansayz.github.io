@@ -1,0 +1,979 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Ahsan Jameel Khan — MSc Bioinformatics Researcher at Jamia Hamdard, New Delhi. Computational Biology, NGS Analysis, AI in Healthcare, Genomic Data Science." />
+    <title>Ahsan Jameel Khan | Computational Biologist & Bioinformatics Researcher</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+    <!-- ═══ NAVBAR ═══ -->
+    <nav id="navbar" class="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-bracket">&lt;</span>AJK<span class="logo-bracket">/&gt;</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#research" class="nav-link">Interests</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#certifications" class="nav-link">Achievements</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ═══ HERO ═══ -->
+    <section id="hero" class="hero">
+        <canvas id="dnaCanvas"></canvas>
+        <div class="hero-overlay"></div>
+        <div class="hero-content" data-aos="fade-up">
+            <div class="hero-badge">
+                <span class="badge-dot"></span>
+                Actively Seeking Jobs &amp; Research Roles · Open to PhD Opportunities
+            </div>
+            <h1 class="hero-title">
+                Ahsan Jameel Khan<br />
+                <span class="gradient-text">Computational Biologist</span> &amp; Aspiring Data Scientist
+            </h1>
+            <p class="hero-subtitle">
+                Bridging Genomics, AI &amp; Healthcare — Transforming Sequencing Data into Biomedical Insight
+            </p>
+            <div class="hero-location">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                New Delhi, India &nbsp;·&nbsp; Jamia Hamdard University
+            </div>
+            <div class="hero-cta">
+                <a href="#projects" class="btn btn-primary">
+                    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path
+                            d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                        </path>
+                    </svg>
+                    View Projects
+                </a>
+                <a href="cv.pdf" class="btn btn-outline" id="cvDownload" download>
+                    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                        <polyline points="7 10 12 15 17 10" />
+                        <line x1="12" y1="15" x2="12" y2="3" />
+                    </svg>
+                    Download CV
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number">MSc</span>
+                    <span class="stat-label">Bioinformatics</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number">2026</span>
+                    <span class="stat-label">Graduating Now</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number">7+</span>
+                    <span class="stat-label">Research Projects</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number">22+</span>
+                    <span class="stat-label">Technical Skills</span>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll to explore</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- ═══ ABOUT ═══ -->
+    <section id="about" class="section about-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">01 — About Me</span>
+                <h2 class="section-title">The Scientist Behind the Code</h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-visual" data-aos="fade-right">
+                    <div class="about-card-wrap">
+                        <div class="profile-ring">
+                            <div class="profile-avatar">
+                                <span class="avatar-initials">AJK</span>
+                            </div>
+                        </div>
+                        <div class="about-info-card glass-card">
+                            <div class="info-row">
+                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#64FFDA"
+                                    stroke-width="2">
+                                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                                </svg>
+                                <span>Jamia Hamdard, New Delhi</span>
+                            </div>
+                            <div class="info-row">
+                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#64FFDA"
+                                    stroke-width="2">
+                                    <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                                    <line x1="16" y1="2" x2="16" y2="6"></line>
+                                    <line x1="8" y1="2" x2="8" y2="6"></line>
+                                    <line x1="3" y1="10" x2="21" y2="10"></line>
+                                </svg>
+                                <span>Graduating 2026 (Final Year)</span>
+                            </div>
+                            <div class="info-row">
+                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#64FFDA"
+                                    stroke-width="2">
+                                    <path
+                                        d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
+                                    </path>
+                                    <polyline points="22,6 12,13 2,6"></polyline>
+                                </svg>
+                                <span>ahsanjameelk@gmail.com</span>
+                            </div>
+                            <div class="info-row">
+                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#64FFDA"
+                                    stroke-width="2">
+                                    <path
+                                        d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 11a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 0h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.74a16 16 0 0 0 6 6l1.06-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.73 16z">
+                                    </path>
+                                </svg>
+                                <span>+91 7651831175</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-text" data-aos="fade-left">
+                    <p class="about-lead">
+                        I am <strong>Ahsan Jameel Khan</strong>, a <strong>Computational Biology &amp;
+                            Bioinformatics</strong> postgraduate at <strong>Jamia Hamdard University, New
+                            Delhi</strong>, with a strong interdisciplinary background spanning Biomedical Sciences,
+                        AI/ML, Neuroscience, and Data Analysis.
+                    </p>
+                    <p>
+                        My research focuses on applying <span class="highlight">next-generation sequencing
+                            analysis</span>, <span class="highlight">AI-driven variant interpretation</span>, and <span
+                            class="highlight">RNA-Seq differential expression</span> to uncover genomic mechanisms
+                        underlying rare disorders and cancer biology.
+                    </p>
+                    <p>
+                        I design and implement Linux-based bioinformatics pipelines — from raw read QC through
+                        alignment, variant calling, and functional annotation — to produce reproducible,
+                        publication-ready findings. I am equally passionate about integrating <span
+                            class="highlight">machine learning</span> and <span class="highlight">deep learning</span>
+                        into computational biology workflows to accelerate biomedical discovery.
+                    </p>
+                    <p>
+                        Beyond research, I am an active participant in scientific discourse — having engaged in webinars
+                        on AI, Machine Learning, Bioinformatics &amp; Healthcare AI, and oncology. I have also
+                        contributed as a volunteer at national-level youth programmes, demonstrating civic scientific
+                        leadership.
+                    </p>
+                    <div class="about-tags">
+                        <span class="tag">NGS Analysis</span>
+                        <span class="tag">AI in Healthcare</span>
+                        <span class="tag">RNA-Seq</span>
+                        <span class="tag">Cancer Biology</span>
+                        <span class="tag">Data Science</span>
+                        <span class="tag">Systems Biology</span>
+                        <span class="tag">Computational Biology</span>
+                        <span class="tag">Aspiring PhD Researcher</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ RESEARCH INTERESTS ═══ -->
+    <section id="research" class="section research-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">02 — Areas of Interest</span>
+                <h2 class="section-title">Research Focus Areas</h2>
+                <p class="section-desc">Exploring the computational frontiers of genomics, AI-driven biomedical
+                    analysis, and cancer biology.</p>
+            </div>
+            <div class="research-grid">
+
+                <div class="research-card glass-card" data-aos="fade-up" data-aos-delay="0">
+                    <div class="research-icon">
+                        <svg viewBox="0 0 48 48" fill="none">
+                            <path d="M8 12 Q16 6 24 12 Q32 18 40 12" stroke="#64FFDA" stroke-width="1.5"
+                                stroke-linecap="round" fill="none" />
+                            <path d="M8 24 Q16 18 24 24 Q32 30 40 24" stroke="#64FFDA" stroke-width="1.5"
+                                stroke-linecap="round" fill="none" />
+                            <path d="M8 36 Q16 30 24 36 Q32 42 40 36" stroke="#64FFDA" stroke-width="1.5"
+                                stroke-linecap="round" fill="none" />
+                            <line x1="20" y1="9" x2="20" y2="39" stroke="#64FFDA" stroke-width="0.6"
+                                stroke-dasharray="2 3" />
+                            <line x1="28" y1="9" x2="28" y2="39" stroke="#64FFDA" stroke-width="0.6"
+                                stroke-dasharray="2 3" />
+                        </svg>
+                    </div>
+                    <h3>Bioinformatics Analysis</h3>
+                    <p>End-to-end genomic data analysis: sequence alignment, genome annotation, variant discovery, and
+                        NGS pipeline development on Linux environments for biomedical research applications.</p>
+                    <div class="research-tags"><span>BLAST</span><span>NGS</span><span>Linux</span><span>Genome
+                            Analysis</span></div>
+                </div>
+
+                <div class="research-card glass-card" data-aos="fade-up" data-aos-delay="80">
+                    <div class="research-icon">
+                        <svg viewBox="0 0 48 48" fill="none">
+                            <rect x="6" y="10" width="36" height="28" rx="3" stroke="#64FFDA" stroke-width="1.5" />
+                            <path d="M14 24 Q20 16 24 24 Q28 32 34 24" stroke="#64FFDA" stroke-width="1.5"
+                                stroke-linecap="round" fill="none" />
+                            <circle cx="38" cy="12" r="5" fill="#64FFDA" fill-opacity="0.15" stroke="#64FFDA"
+                                stroke-width="1" />
+                            <line x1="36" y1="12" x2="40" y2="12" stroke="#64FFDA" stroke-width="1" />
+                            <line x1="38" y1="10" x2="38" y2="14" stroke="#64FFDA" stroke-width="1" />
+                        </svg>
+                    </div>
+                    <h3>AI &amp; Machine Learning in Healthcare</h3>
+                    <p>Applying machine learning, deep learning, and neural networks to clinical and genomic datasets —
+                        variant prioritisation, phenotype prediction, survival analysis, and AI-assisted rare disease
+                        diagnosis.</p>
+                    <div class="research-tags"><span>Machine Learning</span><span>Deep Learning</span><span>Neural
+                            Networks</span><span>Python</span></div>
+                </div>
+
+                <div class="research-card glass-card" data-aos="fade-up" data-aos-delay="160">
+                    <div class="research-icon">
+                        <svg viewBox="0 0 48 48" fill="none">
+                            <circle cx="24" cy="24" r="14" stroke="#64FFDA" stroke-width="1.5" />
+                            <path d="M10 24 Q17 10 24 24 Q31 38 38 24" stroke="#64FFDA" stroke-width="1.5"
+                                stroke-linecap="round" fill="none" />
+                            <line x1="10" y1="24" x2="38" y2="24" stroke="#64FFDA" stroke-width="0.8"
+                                stroke-dasharray="3 2" />
+                        </svg>
+                    </div>
+                    <h3>Computational Biology &amp; Data Science</h3>
+                    <p>Data-driven approaches to biological systems — statistical modelling, biological data
+                        interpretation, data visualisation, and integration of multi-omics datasets for systems-level
+                        biological understanding.</p>
+                    <div class="research-tags"><span>R</span><span>Python</span><span>Data
+                            Modelling</span><span>Omics</span></div>
+                </div>
+
+                <div class="research-card glass-card" data-aos="fade-up" data-aos-delay="0">
+                    <div class="research-icon">
+                        <svg viewBox="0 0 48 48" fill="none">
+                            <ellipse cx="24" cy="18" rx="12" ry="8" stroke="#64FFDA" stroke-width="1.5" />
+                            <ellipse cx="24" cy="30" rx="12" ry="8" stroke="#64FFDA" stroke-width="1.5" />
+                            <line x1="12" y1="24" x2="36" y2="24" stroke="#64FFDA" stroke-width="0.8"
+                                stroke-dasharray="3 2" />
+                            <circle cx="24" cy="18" r="3" fill="#64FFDA" fill-opacity="0.3" />
+                            <circle cx="24" cy="30" r="3" fill="#64FFDA" fill-opacity="0.3" />
+                        </svg>
+                    </div>
+                    <h3>Cancer Biology &amp; Oncology</h3>
+                    <p>Computational profiling of cancer-associated molecular pathways and genomic signatures using
+                        public omics databases. Focus on identifying driver mutations and pathway dysregulation in
+                        oncology contexts.</p>
+                    <div class="research-tags"><span>Cancer Pathways</span><span>Omics
+                            Databases</span><span>Oncology</span></div>
+                </div>
+
+                <div class="research-card glass-card" data-aos="fade-up" data-aos-delay="80">
+                    <div class="research-icon">
+                        <svg viewBox="0 0 48 48" fill="none">
+                            <path d="M10 38 L10 20 L18 28 L24 14 L30 28 L38 10" stroke="#64FFDA" stroke-width="1.5"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                            <circle cx="10" cy="38" r="2.5" fill="#64FFDA" />
+                            <circle cx="38" cy="10" r="2.5" fill="#64FFDA" />
+                        </svg>
+                    </div>
+                    <h3>Next-Generation Sequencing (NGS)</h3>
+                    <p>Design and automation of Linux-based NGS pipelines — covering raw read QC, adapter trimming,
+                        alignment, variant calling, and annotation — for genomic and transcriptomic studies.</p>
+                    <div class="research-tags"><span>NGS</span><span>DNA
+                            Sequencing</span><span>RNA-Seq</span><span>Linux</span></div>
+                </div>
+
+                <div class="research-card glass-card" data-aos="fade-up" data-aos-delay="160">
+                    <div class="research-icon">
+                        <svg viewBox="0 0 48 48" fill="none">
+                            <circle cx="14" cy="24" r="5" stroke="#64FFDA" stroke-width="1.5" />
+                            <circle cx="34" cy="14" r="5" stroke="#64FFDA" stroke-width="1.5" />
+                            <circle cx="34" cy="34" r="5" stroke="#64FFDA" stroke-width="1.5" />
+                            <line x1="19" y1="24" x2="29" y2="16" stroke="#64FFDA" stroke-width="1" />
+                            <line x1="19" y1="24" x2="29" y2="32" stroke="#64FFDA" stroke-width="1" />
+                            <circle cx="24" cy="24" r="2" fill="#64FFDA" fill-opacity="0.4" />
+                        </svg>
+                    </div>
+                    <h3>Systems Biology &amp; Genetic Algorithms</h3>
+                    <p>Modelling biological networks and gene regulatory systems using genetic algorithms, systems-level
+                        approaches, and multi-pathway interaction analysis for mechanistic disease understanding.</p>
+                    <div class="research-tags"><span>Systems Biology</span><span>Genetic Algorithms</span><span>Gene
+                            Networks</span></div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ SKILLS ═══ -->
+    <section id="skills" class="section skills-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">03 — Technical Skills</span>
+                <h2 class="section-title">Computational Toolkit</h2>
+                <p class="section-desc">A verified set of technical skills built through coursework, research projects,
+                    and hands-on lab work at Jamia Hamdard.</p>
+            </div>
+            <div class="skills-layout">
+                <!-- Animated Bars -->
+                <div class="skills-bars" data-aos="fade-right">
+                    <h3 class="bars-section-label">Core Proficiencies</h3>
+
+                    <div class="skill-bar-item">
+                        <div class="skill-bar-header"><span class="skill-name">Sequence Alignment &amp; Genome
+                                Analysis</span><span class="skill-pct">Top Skill</span></div>
+                        <div class="skill-bar-track">
+                            <div class="skill-bar-fill" data-width="92"></div>
+                        </div>
+                    </div>
+                    <div class="skill-bar-item">
+                        <div class="skill-bar-header"><span class="skill-name">NGS &amp; Genome Sequencing</span><span
+                                class="skill-pct">Top Skill</span></div>
+                        <div class="skill-bar-track">
+                            <div class="skill-bar-fill" data-width="88"></div>
+                        </div>
+                    </div>
+                    <div class="skill-bar-item">
+                        <div class="skill-bar-header"><span class="skill-name">Python (Programming)</span><span
+                                class="skill-pct">Proficient</span></div>
+                        <div class="skill-bar-track">
+                            <div class="skill-bar-fill" data-width="82"></div>
+                        </div>
+                    </div>
+                    <div class="skill-bar-item">
+                        <div class="skill-bar-header"><span class="skill-name">R (Programming Language)</span><span
+                                class="skill-pct">Proficient</span></div>
+                        <div class="skill-bar-track">
+                            <div class="skill-bar-fill" data-width="78"></div>
+                        </div>
+                    </div>
+                    <div class="skill-bar-item">
+                        <div class="skill-bar-header"><span class="skill-name">Machine Learning &amp; Deep
+                                Learning</span><span class="skill-pct">Intermediate</span></div>
+                        <div class="skill-bar-track">
+                            <div class="skill-bar-fill" data-width="74"></div>
+                        </div>
+                    </div>
+                    <div class="skill-bar-item">
+                        <div class="skill-bar-header"><span class="skill-name">RNA-Seq Analysis</span><span
+                                class="skill-pct">Proficient</span></div>
+                        <div class="skill-bar-track">
+                            <div class="skill-bar-fill" data-width="80"></div>
+                        </div>
+                    </div>
+                    <div class="skill-bar-item">
+                        <div class="skill-bar-header"><span class="skill-name">Biological Data Analysis &amp;
+                                Interpretation</span><span class="skill-pct">Proficient</span></div>
+                        <div class="skill-bar-track">
+                            <div class="skill-bar-fill" data-width="85"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Categorised Chips -->
+                <div class="skills-chips-col" data-aos="fade-left">
+
+                    <h3 class="chips-title">Programming Languages</h3>
+                    <div class="skills-chips">
+                        <div class="skill-chip"><span class="chip-icon">◈</span>Python</div>
+                        <div class="skill-chip"><span class="chip-icon">◈</span>R</div>
+                        <div class="skill-chip"><span class="chip-icon">◈</span>Java</div>
+                        <div class="skill-chip"><span class="chip-icon">◈</span>Perl</div>
+                        <div class="skill-chip"><span class="chip-icon">◈</span>SQL / MySQL</div>
+                        <div class="skill-chip"><span class="chip-icon">◈</span>Linux / Bash</div>
+                    </div>
+
+                    <h3 class="chips-title" style="margin-top:1.6rem;">Bioinformatics &amp; Genomics</h3>
+                    <div class="skills-chips">
+                        <div class="skill-chip"><span class="chip-icon">◈</span>Sequence Alignment</div>
+                        <div class="skill-chip"><span class="chip-icon">◈</span>Genome Sequencing</div>
+                        <div class="skill-chip"><span class="chip-icon">◈</span>DNA Sequencing</div>
+                        <div class="skill-chip"><span class="chip-icon">◈</span>NGS Analysis</div>
+                        <div class="skill-chip"><span class="chip-icon">◈</span>RNA-Seq Analysis</div>
+                        <div class="skill-chip"><span class="chip-icon">◈</span>Genome Analysis</div>
+                        <div class="skill-chip"><span class="chip-icon">◈</span>Biomedical Informatics</div>
+                    </div>
+
+                    <h3 class="chips-title" style="margin-top:1.6rem;">Data Science &amp; AI</h3>
+                    <div class="skills-chips">
+                        <div class="skill-chip"><span class="chip-icon">◈</span>Machine Learning</div>
+                        <div class="skill-chip"><span class="chip-icon">◈</span>Deep Learning</div>
+                        <div class="skill-chip"><span class="chip-icon">◈</span>Neural Networks</div>
+                        <div class="skill-chip"><span class="chip-icon">◈</span>Artificial Intelligence</div>
+                        <div class="skill-chip"><span class="chip-icon">◈</span>Data Modelling &amp; Viz</div>
+                        <div class="skill-chip"><span class="chip-icon">◈</span>Genetic Algorithms</div>
+                    </div>
+
+                    <h3 class="chips-title" style="margin-top:1.6rem;">Platforms &amp; Technologies</h3>
+                    <div class="skills-chips">
+                        <div class="skill-chip"><span class="chip-icon">◈</span>Database Design</div>
+                        <div class="skill-chip"><span class="chip-icon">◈</span>Database Monitoring</div>
+                        <div class="skill-chip"><span class="chip-icon">◈</span>Hadoop</div>
+                        <div class="skill-chip"><span class="chip-icon">◈</span>Systems Biology</div>
+                        <div class="skill-chip"><span class="chip-icon">◈</span>Cancer Biology</div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ PROJECTS ═══ -->
+    <section id="projects" class="section projects-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">04 — Research &amp; Projects</span>
+                <h2 class="section-title">Computational Research Work</h2>
+                <p class="section-desc">Research and technical projects spanning NGS pipeline development, AI-driven
+                    variant analysis, RNA-Seq, and cancer genomics.</p>
+            </div>
+            <div class="projects-grid">
+
+                <!-- P1 -->
+                <div class="project-card glass-card" data-aos="fade-up" data-aos-delay="0">
+                    <div class="project-number">01</div>
+                    <div class="project-header">
+                        <div class="project-status">Completed</div>
+                        <h3 class="project-title">Automated NGS Analysis Pipeline</h3>
+                    </div>
+                    <div class="project-section-block">
+                        <h4>Problem Statement</h4>
+                        <p>Manual NGS data processing is time-consuming and error-prone. Developed an automated
+                            Linux-based pipeline for end-to-end next-generation sequencing data analysis, from raw reads
+                            to annotated variants.</p>
+                    </div>
+                    <div class="project-section-block">
+                        <h4>Methodology</h4>
+                        <p>Automated pipeline construction using Bash scripting — raw read QC (FastQC) → adapter
+                            trimming → alignment → SAM/BAM processing → variant calling → annotation — fully automated
+                            on a Linux environment.</p>
+                    </div>
+                    <div class="project-section-block">
+                        <h4>Outcome</h4>
+                        <p>Successfully deployed an end-to-end reproducible NGS workflow, significantly reducing manual
+                            processing time and enabling scalable genomic analyses.</p>
+                    </div>
+                    <div class="project-tools">
+                        <span class="tool-tag">Linux / Bash</span><span class="tool-tag">NGS</span>
+                        <span class="tool-tag">FastQC</span><span class="tool-tag">Genome Analysis</span>
+                    </div>
+                </div>
+
+                <!-- P2 -->
+                <div class="project-card glass-card" data-aos="fade-up" data-aos-delay="80">
+                    <div class="project-number">02</div>
+                    <div class="project-header">
+                        <div class="project-status active">Ongoing</div>
+                        <h3 class="project-title">Genomic Signature Profiling for Disease Association</h3>
+                    </div>
+                    <div class="project-section-block">
+                        <h4>Problem Statement</h4>
+                        <p>Computational identification of disease-associated genomic signatures using public sequencing
+                            datasets to uncover variant patterns linked to specific pathological conditions.</p>
+                    </div>
+                    <div class="project-section-block">
+                        <h4>Methodology</h4>
+                        <p>Mining public sequencing repositories (SRA, GEO) → bioinformatics signature extraction →
+                            statistical association testing → cross-dataset validation using Python and R-based genomic
+                            analysis tools.</p>
+                    </div>
+                    <div class="project-section-block">
+                        <h4>Outcome</h4>
+                        <p>Ongoing — working towards identifying reproducible genomic biomarkers that can serve as
+                            diagnostic or prognostic signatures across patient cohorts.</p>
+                    </div>
+                    <div class="project-tools">
+                        <span class="tool-tag">Python</span><span class="tool-tag">R</span>
+                        <span class="tool-tag">DNA Sequencing</span><span class="tool-tag">Genome Analysis</span>
+                    </div>
+                </div>
+
+                <!-- P3 -->
+                <div class="project-card glass-card" data-aos="fade-up" data-aos-delay="160">
+                    <div class="project-number">03</div>
+                    <div class="project-header">
+                        <div class="project-status active">Ongoing</div>
+                        <h3 class="project-title">AI-Assisted Variant Prioritization for Rare Disorders</h3>
+                    </div>
+                    <div class="project-section-block">
+                        <h4>Problem Statement</h4>
+                        <p>Rare genetic disorders generate thousands of candidate variants per patient, making manual
+                            prioritisation infeasible. Machine learning can accelerate the identification of clinically
+                            relevant variants.</p>
+                    </div>
+                    <div class="project-section-block">
+                        <h4>Methodology</h4>
+                        <p>Feature engineering from variant annotations → training ML classifiers (Random Forest, neural
+                            networks) → evaluation against ClinVar/OMIM-validated pathogenic sets → clinical
+                            prioritisation ranking.</p>
+                    </div>
+                    <div class="project-section-block">
+                        <h4>Outcome</h4>
+                        <p>Ongoing — developing a training dataset and ML model that aims to outperform conventional
+                            rule-based variant filtering approaches for rare disease cohorts.</p>
+                    </div>
+                    <div class="project-tools">
+                        <span class="tool-tag">Machine Learning</span><span class="tool-tag">Deep Learning</span>
+                        <span class="tool-tag">Python</span><span class="tool-tag">Neural Networks</span><span
+                            class="tool-tag">NGS</span>
+                    </div>
+                </div>
+
+                <!-- P4 -->
+                <div class="project-card glass-card" data-aos="fade-up" data-aos-delay="0">
+                    <div class="project-number">04</div>
+                    <div class="project-header">
+                        <div class="project-status active">Ongoing</div>
+                        <h3 class="project-title">Immune Gene Expression Analysis Using RNA-Seq</h3>
+                    </div>
+                    <div class="project-section-block">
+                        <h4>Problem Statement</h4>
+                        <p>Differential expression analysis of immune-related genes using RNA-Seq datasets to understand
+                            transcriptional changes in immune contexts — essential for immunology and infectious disease
+                            research.</p>
+                    </div>
+                    <div class="project-section-block">
+                        <h4>Methodology</h4>
+                        <p>RNA-Seq data retrieval → quality control → read alignment → normalisation → differential
+                            expression analysis using R (DESeq2/edgeR) → pathway enrichment analysis of immune gene
+                            sets.</p>
+                    </div>
+                    <div class="project-section-block">
+                        <h4>Outcome</h4>
+                        <p>Ongoing — identifying differentially expressed immune genes and functionally annotating them
+                            using KEGG/GO pathway databases for biological interpretation.</p>
+                    </div>
+                    <div class="project-tools">
+                        <span class="tool-tag">RNA-Seq Analysis</span><span class="tool-tag">R</span>
+                        <span class="tool-tag">Python</span><span class="tool-tag">Biological Data Analysis</span>
+                    </div>
+                </div>
+
+                <!-- P5 -->
+                <div class="project-card glass-card" data-aos="fade-up" data-aos-delay="80">
+                    <div class="project-number">05</div>
+                    <div class="project-header">
+                        <div class="project-status">Initiated</div>
+                        <h3 class="project-title">Cancer Pathway Analysis Using Public Omics Databases</h3>
+                    </div>
+                    <div class="project-section-block">
+                        <h4>Problem Statement</h4>
+                        <p>Computational analysis of cancer-associated molecular pathways using publicly available omics
+                            datasets to identify dysregulated signalling networks in malignancies.</p>
+                    </div>
+                    <div class="project-section-block">
+                        <h4>Methodology</h4>
+                        <p>TCGA / GEO data retrieval → multi-omics integration → pathway enrichment (KEGG, Reactome) →
+                            network-level cancer pathway maps → identification of key regulatory hubs.</p>
+                    </div>
+                    <div class="project-section-block">
+                        <h4>Outcome</h4>
+                        <p>Initiated — framework design phase. Aims to provide a publicly accessible pathway-level view
+                            of cancer genomics as an educational and research resource.</p>
+                    </div>
+                    <div class="project-tools">
+                        <span class="tool-tag">Cancer Biology</span><span class="tool-tag">Python</span>
+                        <span class="tool-tag">R</span><span class="tool-tag">Data Interpretation</span>
+                    </div>
+                </div>
+
+                <!-- P6 -->
+                <div class="project-card glass-card" data-aos="fade-up" data-aos-delay="160">
+                    <div class="project-number">06</div>
+                    <div class="project-header">
+                        <div class="project-status">Completed</div>
+                        <h3 class="project-title">Comparative Study of Sequence Alignment Tools</h3>
+                    </div>
+                    <div class="project-section-block">
+                        <h4>Problem Statement</h4>
+                        <p>Evaluation and benchmarking of commonly used sequence alignment tools for genomic data
+                            analysis — assessing performance, accuracy, and computational efficiency across datasets.
+                        </p>
+                    </div>
+                    <div class="project-section-block">
+                        <h4>Methodology</h4>
+                        <p>Selection of standard genomic test datasets → parallel execution of multiple alignment tools
+                            → statistical comparison of alignment metrics (accuracy, speed, memory) → synthesis of tool
+                            recommendations.</p>
+                    </div>
+                    <div class="project-section-block">
+                        <h4>Outcome</h4>
+                        <p>Generated a comparative performance matrix of popular alignment tools, offering practical
+                            guidance for researchers in selecting tools based on dataset type and experimental
+                            requirements.</p>
+                    </div>
+                    <div class="project-tools">
+                        <span class="tool-tag">Sequence Alignment</span><span class="tool-tag">Genome Sequencing</span>
+                        <span class="tool-tag">Linux</span><span class="tool-tag">Python</span><span
+                            class="tool-tag">R</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ EDUCATION ═══ -->
+    <section id="education" class="section education-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">05 — Academic Background</span>
+                <h2 class="section-title">Education Timeline</h2>
+            </div>
+            <div class="timeline">
+
+                <div class="timeline-item" data-aos="fade-up">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <div class="timeline-meta">
+                            <span class="timeline-year">July 2024 — June 2026</span>
+                            <span class="timeline-badge current">Current</span>
+                        </div>
+                        <h3 class="timeline-degree">Master of Science (MSc)</h3>
+                        <h4 class="timeline-field">Computational Biology, Systems Biology &amp; Bioinformatics</h4>
+                        <p class="timeline-inst">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#64FFDA"
+                                stroke-width="2">
+                                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                                <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                            </svg>
+                            Jamia Hamdard, New Delhi, India
+                        </p>
+                        <p class="timeline-desc">Specialisation in computational biology, bioinformatics, NGS data
+                            analysis, and AI applications in biomedical sciences. Actively engaged in research projects
+                            on genomic signature profiling, AI-assisted variant prioritisation, and RNA-Seq differential
+                            expression analysis.</p>
+                        <div class="timeline-skills">
+                            <span>Computational Biology</span>
+                            <span>Neural Networks</span>
+                            <span>NGS Analysis</span>
+                            <span>Systems Biology</span>
+                            <span>Bioinformatics</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="80">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <div class="timeline-meta">
+                            <span class="timeline-year">July 2021 — June 2024</span>
+                            <span class="timeline-badge">Completed</span>
+                        </div>
+                        <h3 class="timeline-degree">Bachelor of Science (BSc)</h3>
+                        <h4 class="timeline-field">Science (Chemistry, Zoology &amp; Botany)</h4>
+                        <p class="timeline-inst">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#64FFDA"
+                                stroke-width="2">
+                                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                                <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                            </svg>
+                            Deen Dayal Upadhyaya (DDU) Gorakhpur University, Gorakhpur, India
+                        </p>
+                        <p class="timeline-desc">Foundation in life sciences, covering biology, biochemistry, and
+                            scientific methodology. Built the quantitative and analytical reasoning skills that form the
+                            basis of current computational biology and bioinformatics graduate research.</p>
+                        <div class="timeline-skills">
+                            <span>Biology</span>
+                            <span>Biomedical Sciences</span>
+                            <span>Scientific Analysis</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ CERTIFICATIONS ═══ -->
+    <section id="certifications" class="section cert-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">06 — Certifications &amp; Achievements</span>
+                <h2 class="section-title">Academic &amp; Professional Activities</h2>
+            </div>
+            <div class="cert-grid">
+
+                <!-- Cert 1: VBYP Volunteer -->
+                <div class="cert-card glass-card" data-aos="fade-up" data-aos-delay="0">
+                    <div class="cert-icon">
+                        <svg viewBox="0 0 48 48" fill="none">
+                            <circle cx="24" cy="18" r="9" stroke="#64FFDA" stroke-width="1.5" />
+                            <path d="M8 44 C8 34 16 30 24 30 C32 30 40 34 40 44" stroke="#64FFDA" stroke-width="1.5"
+                                stroke-linecap="round" />
+                            <path d="M18 44 L21 38 L24 44 L27 38 L30 44" stroke="#64FFDA" stroke-width="1"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                    <div class="cert-body">
+                        <h3>Volunteer — Viksit Bharat Youth Parliament</h3>
+                        <p class="cert-issuer">NYKS, Ministry of Youth Affairs &amp; Sports · Jamia Hamdard</p>
+                        <p class="cert-year">March 19–20, 2025</p>
+                        <p class="cert-detail">Certificate of Appreciation for volunteering at the District Level Round
+                            of Viksit Bharat Youth Parliament (VBYP) — a national initiative promoting civic
+                            participation among youth.</p>
+                    </div>
+                    <div class="cert-badge">Volunteer</div>
+                </div>
+
+                <!-- Cert 2: CPR AED First Aid -->
+                <div class="cert-card glass-card" data-aos="fade-up" data-aos-delay="80">
+                    <div class="cert-icon">
+                        <svg viewBox="0 0 48 48" fill="none">
+                            <rect x="8" y="8" width="32" height="32" rx="4" stroke="#64FFDA" stroke-width="1.5" />
+                            <line x1="24" y1="16" x2="24" y2="32" stroke="#64FFDA" stroke-width="2"
+                                stroke-linecap="round" />
+                            <line x1="16" y1="24" x2="32" y2="24" stroke="#64FFDA" stroke-width="2"
+                                stroke-linecap="round" />
+                        </svg>
+                    </div>
+                    <div class="cert-body">
+                        <h3>CPR, AED &amp; First Aid Certification</h3>
+                        <p class="cert-issuer">NHCPS (National Health Care Provider Solutions)</p>
+                        <p class="cert-year">March 9, 2025</p>
+                        <p class="cert-detail">Certified in CPR, AED use, and First Aid through Save a Life
+                            Certifications. Designated for 6 Category 2 CME Credits by NHCPS (nhcps.com).</p>
+                    </div>
+                    <div class="cert-badge">Certificate</div>
+                </div>
+
+                <!-- Cert 3: Hadoop Workshop -->
+                <div class="cert-card glass-card" data-aos="fade-up" data-aos-delay="160">
+                    <div class="cert-icon">
+                        <svg viewBox="0 0 48 48" fill="none">
+                            <rect x="6" y="10" width="36" height="28" rx="3" stroke="#64FFDA" stroke-width="1.5" />
+                            <path d="M14 20 L14 28 M20 16 L20 28 M26 22 L26 28 M32 18 L32 28" stroke="#64FFDA"
+                                stroke-width="2" stroke-linecap="round" />
+                        </svg>
+                    </div>
+                    <div class="cert-body">
+                        <h3>Hadoop Workshop Participation</h3>
+                        <p class="cert-issuer">Copy Code Community · Jamia Hamdard, New Delhi</p>
+                        <p class="cert-year">March 8, 2025</p>
+                        <p class="cert-detail">Hands-on workshop covering Hadoop Distributed File System (HDFS) and
+                            MapReduce programming paradigms for large-scale data processing. Credential ID:
+                            1741432156822.</p>
+                    </div>
+                    <div class="cert-badge">Workshop</div>
+                </div>
+
+                <!-- Cert 4: Oncology Updates 4.0 -->
+                <div class="cert-card glass-card" data-aos="fade-up" data-aos-delay="0">
+                    <div class="cert-icon">
+                        <svg viewBox="0 0 48 48" fill="none">
+                            <circle cx="24" cy="24" r="14" stroke="#64FFDA" stroke-width="1.5" />
+                            <circle cx="24" cy="24" r="7" stroke="#64FFDA" stroke-width="1" fill="#64FFDA"
+                                fill-opacity="0.08" />
+                            <path d="M24 10 L24 38 M10 24 L38 24" stroke="#64FFDA" stroke-width="0.8"
+                                stroke-dasharray="2 3" />
+                        </svg>
+                    </div>
+                    <div class="cert-body">
+                        <h3>Oncology Updates 4.0</h3>
+                        <p class="cert-issuer">International Association for Integrated Oncology (IAIO)</p>
+                        <p class="cert-year">October 25–26, 2024</p>
+                        <p class="cert-detail">Webinar participation covering updated roles of immunotherapy and
+                            chemotherapy in oncology. Professional development in cancer treatment science and clinical
+                            oncology updates.</p>
+                    </div>
+                    <div class="cert-badge">Webinar</div>
+                </div>
+
+                <!-- Cert 5: Breast Cancer Conclave -->
+                <div class="cert-card glass-card" data-aos="fade-up" data-aos-delay="80">
+                    <div class="cert-icon">
+                        <svg viewBox="0 0 48 48" fill="none">
+                            <polygon points="24,6 30,18 44,20 34,30 36,44 24,38 12,44 14,30 4,20 18,18" stroke="#64FFDA"
+                                stroke-width="1.5" fill="none" />
+                            <polygon points="24,6 30,18 44,20 34,30 36,44 24,38 12,44 14,30 4,20 18,18" fill="#64FFDA"
+                                fill-opacity="0.06" />
+                        </svg>
+                    </div>
+                    <div class="cert-body">
+                        <h3>Breast Cancer Conclave: Redefining HER2</h3>
+                        <p class="cert-issuer">IAIO in association with AstraZeneca</p>
+                        <p class="cert-year">October 21, 2024</p>
+                        <p class="cert-detail">Professional webinar focused on HER2-targeted therapy advances in breast
+                            cancer treatment — covering latest clinical trial outcomes and precision oncology
+                            strategies.</p>
+                    </div>
+                    <div class="cert-badge">Webinar</div>
+                </div>
+
+                <!-- MSc Admission Achievement -->
+                <div class="cert-card glass-card" data-aos="fade-up" data-aos-delay="160">
+                    <div class="cert-icon">
+                        <svg viewBox="0 0 48 48" fill="none">
+                            <path d="M10 38 L10 14 L38 14 L38 38 Z" stroke="#64FFDA" stroke-width="1.5" fill="none" />
+                            <path d="M10 14 L24 6 L38 14" stroke="#64FFDA" stroke-width="1.5" stroke-linejoin="round"
+                                fill="none" />
+                            <rect x="20" y="26" width="8" height="12" stroke="#64FFDA" stroke-width="1.5" />
+                        </svg>
+                    </div>
+                    <div class="cert-body">
+                        <h3>MSc Admission — Jamia Hamdard</h3>
+                        <p class="cert-issuer">Jamia Hamdard University, New Delhi</p>
+                        <p class="cert-year">July 2024</p>
+                        <p class="cert-detail">Successfully secured admission to the MSc programme in Biomathematics,
+                            Bioinformatics &amp; Computational Biology at Jamia Hamdard — one of India's premier
+                            biomedical research institutions.</p>
+                    </div>
+                    <div class="cert-badge">Achievement</div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ CONTACT ═══ -->
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">07 — Contact</span>
+                <h2 class="section-title">Let's Collaborate</h2>
+                <p class="section-desc">Open to research collaborations, PhD applications, international research
+                    internships, and scientific discussions in computational biology &amp; AI-driven genomics.</p>
+            </div>
+            <div class="contact-layout" data-aos="fade-up">
+                <div class="contact-card glass-card">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="#64FFDA" stroke-width="1.5">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
+                                </path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
+                        </div>
+                        <div>
+                            <span class="contact-label">Email</span>
+                            <a href="mailto:ahsanjameelk@gmail.com" class="contact-value">ahsanjameelk@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="#64FFDA" stroke-width="1.5">
+                                <path
+                                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 11a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 0h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.74a16 16 0 0 0 6 6l1.06-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.73 16z">
+                                </path>
+                            </svg>
+                        </div>
+                        <div>
+                            <span class="contact-label">Phone</span>
+                            <a href="tel:+917651831175" class="contact-value">+91 7651831175</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="#64FFDA" stroke-width="1.5">
+                                <path
+                                    d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z">
+                                </path>
+                                <rect x="2" y="9" width="4" height="12"></rect>
+                                <circle cx="4" cy="4" r="2"></circle>
+                            </svg>
+                        </div>
+                        <div>
+                            <span class="contact-label">LinkedIn</span>
+                            <a href="https://www.linkedin.com/in/ahsansayz" target="_blank"
+                                class="contact-value">linkedin.com/in/ahsansayz</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="#64FFDA" stroke-width="1.5">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                        </div>
+                        <div>
+                            <span class="contact-label">Location</span>
+                            <span class="contact-value" style="color:var(--text-2);">Johri Farm, Noor Nagar Ext., Delhi
+                                110025</span>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="#64FFDA" stroke-width="1.5">
+                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                                <polyline points="7 10 12 15 17 10" />
+                                <line x1="12" y1="15" x2="12" y2="3" />
+                            </svg>
+                        </div>
+                        <div>
+                            <span class="contact-label">Curriculum Vitae</span>
+                            <a href="#" class="contact-value" id="cvDownload2">Download CV (PDF)</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-note glass-card" data-aos="fade-left">
+                    <div class="quote-icon">"</div>
+                    <p class="contact-quote">Data is the new biology — and those who can read it will reshape medicine.
+                    </p>
+                    <span class="quote-attr">— Research Philosophy</span>
+                    <div class="contact-availability">
+                        <span class="avail-dot"></span>
+                        <span>Actively seeking jobs &amp; research positions · Open to PhD opportunities — 2026</span>
+                    </div>
+                    <div class="contact-focus-areas">
+                        <h4>Areas of Interest for Collaboration</h4>
+                        <div class="focus-list">
+                            <div class="focus-item">→ Bioinformatics analysis &amp; NGS pipelines</div>
+                            <div class="focus-item">→ AI &amp; machine learning in healthcare</div>
+                            <div class="focus-item">→ Cancer genomics &amp; pathway analysis</div>
+                            <div class="focus-item">→ RNA-Seq &amp; transcriptomics</div>
+                            <div class="focus-item">→ Computational biology research</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ FOOTER ═══ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-inner">
+                <span class="footer-logo"><span class="logo-bracket">&lt;</span>AJK<span
+                        class="logo-bracket">/&gt;</span></span>
+                <p class="footer-copy">Ahsan Jameel Khan · Computational Biology Portfolio · New Delhi, India · 2025</p>
+                <div class="footer-links">
+                    <a href="#hero">Top</a>
+                    <a href="mailto:ahsanjameelk@gmail.com">Email</a>
+                    <a href="https://www.linkedin.com/in/ahsansayz" target="_blank">LinkedIn</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
